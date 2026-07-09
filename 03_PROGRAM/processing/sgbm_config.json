@@ -1,0 +1,8 @@
+{
+    "minDisparity": 0,
+    "numDisparities": 128,
+    "blockSize": 9,
+    "uniquenessRatio": 11,
+    "speckleWindowSize": 150,
+    "speckleRange": 32
+}

@@ -1,0 +1,34 @@
+index,backend,opened,read_ok,actual_width,actual_height,actual_fps,frame_shape,snapshot
+0,DSHOW,YES,YES,1280,720,30.00003000003,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_0_DSHOW.jpg
+0,MSMF,YES,YES,1280,720,30.0,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_0_MSMF.jpg
+0,ANY,YES,YES,1280,720,30.0,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_0_ANY.jpg
+1,DSHOW,YES,YES,1280,720,30.00003000003,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_1_DSHOW.jpg
+1,MSMF,YES,YES,1280,720,30.0,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_1_MSMF.jpg
+1,ANY,YES,YES,1280,720,30.0,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_1_ANY.jpg
+2,DSHOW,YES,YES,1280,720,30.00003000003,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_2_DSHOW.jpg
+2,MSMF,YES,YES,1280,720,30.0,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_2_MSMF.jpg
+2,ANY,YES,YES,1280,720,30.0,"(720, 1280, 3)",C:\Users\Asus\Documents\TA_PUPUK\05_HASIL\camera_test\camera_index_2_ANY.jpg
+3,DSHOW,NO,NO,,,,,
+3,MSMF,NO,NO,,,,,
+3,ANY,NO,NO,,,,,
+4,DSHOW,NO,NO,,,,,
+4,MSMF,NO,NO,,,,,
+4,ANY,NO,NO,,,,,
+5,DSHOW,NO,NO,,,,,
+5,MSMF,NO,NO,,,,,
+5,ANY,NO,NO,,,,,
+6,DSHOW,NO,NO,,,,,
+6,MSMF,NO,NO,,,,,
+6,ANY,NO,NO,,,,,
+7,DSHOW,NO,NO,,,,,
+7,MSMF,NO,NO,,,,,
+7,ANY,NO,NO,,,,,
+8,DSHOW,NO,NO,,,,,
+8,MSMF,NO,NO,,,,,
+8,ANY,NO,NO,,,,,
+9,DSHOW,NO,NO,,,,,
+9,MSMF,NO,NO,,,,,
+9,ANY,NO,NO,,,,,
+10,DSHOW,NO,NO,,,,,
+10,MSMF,NO,NO,,,,,
+10,ANY,NO,NO,,,,,
